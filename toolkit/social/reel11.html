@@ -1,0 +1,54 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Reel 11</title>
+<link rel="stylesheet" href="common.css"><style>html,body,#stage{width:1080px;height:1920px}
+.tc{position:absolute;left:0;width:940px;height:150px;display:flex;align-items:center;gap:26px;padding:0 34px}
+.tc img{width:84px;height:84px;border-radius:50%;flex:none}
+.tc .tt{font-size:34px;font-weight:600}.tc .tf{font-size:25px;color:var(--mut);margin-top:6px}
+.tc .pill{margin-left:auto;height:56px;font-size:24px;flex:none}
+.tc .pill i{width:14px;height:14px;border-radius:50%;display:block}
+</style></head><body>
+<div id="stage">
+  <div id="glowA" class="glow" style="background:radial-gradient(circle,rgba(75,103,246,.28) 0%,rgba(75,103,246,0) 60%)"></div>
+  <div id="glowB" class="glow" style="background:radial-gradient(circle,rgba(0,214,170,.17) 0%,rgba(0,214,170,0) 60%)"></div>
+  <div class="scene" id="s0">
+    <div class="a pill" id="pl" style="left:70px;top:300px;background:rgba(75,103,246,.16);color:#9fb0ff;font-size:30px;height:68px">Siz: “Projeler ne durumda?”</div>
+    <div class="a h1" id="h0" style="left:70px;top:410px;width:940px;font-size:112px"><span class="ln"><span>Cevap:</span></span><span class="ln"><span style="color:var(--red)">“Excel'e bakayım.”</span></span></div>
+    <div id="nts" class="a" style="left:0;top:0;width:1080px;height:1920px"></div>
+    <div id="lock" class="a card" style="left:120px;top:1060px;width:840px;padding:36px 40px;border-color:rgba(240,69,58,.5);box-shadow:0 30px 60px rgba(0,0,0,.6)">
+      <div style="display:flex;align-items:center;gap:18px;font-size:34px;font-weight:700;color:var(--red)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f0453a" stroke-width="2.4"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Dosya kilitli</div>
+      <div style="font-size:30px;color:#cfd5df;margin-top:14px;line-height:1.35">takip_listesi_GÜNCEL(3).xlsx<br>başka bir kullanıcı tarafından düzenleniyor.</div></div>
+    <div class="a h1" id="q" style="left:70px;top:1380px;width:940px;font-size:60px">Hangisi son hâli? 🙃</div>
+  </div>
+  <div class="scene" id="s1">
+    <div class="a h1" id="h1" style="left:70px;top:300px;width:940px;font-size:100px"><span class="ln"><span>Gorew'de durum</span></span><span class="ln"><span class="grad">herkes için aynı.</span></span></div>
+    <div id="tasks" class="a" style="left:70px;top:660px;width:940px;height:540px"></div>
+    <div class="a sub" id="s1s" style="left:70px;top:1240px;width:940px;font-size:40px;color:#cfd5df">Web, iOS ve Android'de aynı, güncel ekran.<br><b style="color:#fff;font-weight:600">Dosya gönderen yok, herkes aynı yere bakar.</b></div>
+  </div>
+  <div class="scene" id="s2">
+    <img class="a" id="eIcon" src="../assets/logo_icon.png" style="left:440px;top:440px;width:200px;height:198px">
+    <img class="a" id="eWord" src="../assets/logo_word.png" style="left:315px;top:690px;width:450px;height:114px">
+    <div class="a h1" id="t1" style="left:0;top:930px;width:1080px;text-align:center;font-size:72px;font-weight:600;line-height:1.2">Son hâli dosyada değil,</div>
+    <div class="a h1 grad" id="t2" style="left:0;top:1020px;width:1080px;text-align:center;font-size:72px;font-weight:600;line-height:1.2">ekranda.</div>
+    <div class="a" id="url" style="left:300px;top:1260px;width:480px;height:84px;border-radius:42px;border:2px solid #2f3540;display:grid;place-items:center;font-size:34px;font-weight:600;color:#e6e9ef">www.gorew.com.tr</div>
+  </div>
+</div>
+<script src="common.js"></script>
+<script>
+const NT=[{x:80,y:720,c:'#2a9d5c',i:'chat',h:'Ekip Grubu',m:'10:02',b:'Excel’i güncelleyip atıyorum',r:-2.5},
+ {x:380,y:860,c:'#3d6fd6',i:'mail',h:'E-posta',m:'10:09',b:'Re: Fw: takip_listesi_son.xlsx',k:'7',r:2}];
+const nts=NT.map(n=>{const d=notif(n);$('nts').appendChild(d);return d;});
+const TK=[{t:'Fuar stand kurulumu',f:'Burak Ö. · Teslim Perşembe',img:'av1',c:'#2bd47f',s:'Yapılıyor'},
+ {t:'Bayi fiyat listesi',f:'Caner A. · Teslim Cuma',img:'av2',c:'#f5a524',s:'Hazır'},
+ {t:'Yeni şube tabelası',f:'Satın alma · Sıra sizde',img:'av3',c:'#f0453a',s:'Onay bekliyor'}];
+const tk=TK.map((k,i)=>{const d=el(`<div class="tc card a" style="top:${i*185}px"><img src="../assets/${k.img}.png"><div><div class="tt">${k.t}</div><div class="tf">${k.f}</div></div><div class="pill" style="background:${k.c}22;color:${k.c}"><i style="background:${k.c}"></i>${k.s}</div></div>`);$('tasks').appendChild(d);return d;});
+function render(t){glows(t);
+  if(scene($('s0'),t,0,5.4,.01,.3)){fadeUp($('pl'),t,.05,.4,14);reveal($('h0'),t,.3,.25);
+    nts.forEach((d,i)=>{const t0=1.1+i*.45;const p=P(t,t0,t0+.35);T(d,{y:(1-eb(p))*-50,r:NT[i].r,s:L(.9,1,eb(p)),op:C(p*3)});});
+    const lp=P(t,2.1,2.45);const sh=t>2.1&&t<2.6?Math.sin(t*60)*9*(1-P(t,2.1,2.6)):0;T($('lock'),{x:sh,s:L(.85,1,eb(lp)),op:C(lp*3)});
+    const qp=P(t,3.0,3.4);T($('q'),{y:(1-eo(qp))*20,op:qp});}
+  if(scene($('s1'),t,5.3,10.0)){reveal($('h1'),t,5.4);tk.forEach((d,i)=>{const t0=6.0+i*.3;const p=P(t,t0,t0+.4);T(d,{y:(1-eb(p))*40,s:L(.92,1,eb(p)),op:C(p*3)});});fadeUp($('s1s'),t,7.2,.5,20);}
+  if(scene($('s2'),t,9.9,14,.3,.01)){const ip=P(t,10.0,10.0+.5);T($('eIcon'),{s:pop(t,10.0,.5),r:(1-eo(ip))*-90,op:C(ip*3)});
+    const wp=eo(P(t,10.0+.3,10.0+.8));$('eWord').style.clipPath=`inset(0 ${(1-wp)*100}% 0 0)`;T($('eWord'),{op:wp});
+    fadeUp($('t1'),t,10.0+.7,.5,30);fadeUp($('t2'),t,10.0+1.0,.5,30);fadeUp($('url'),t,10.0+1.5,.5,16);}
+}
+window.render=render;window.ready=ready();autoplay(14);
+</script></body></html>

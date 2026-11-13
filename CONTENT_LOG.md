@@ -24,5 +24,10 @@
 | 2026-11-11 10:00 | Carousel (6) | Şirket büyürken düzeni koruyan 4 ayar: çalışma alanları, Kanban panolar, roller ve yetkiler, her şey tek yerde | 2026-w46/gorew_c8_* |
 | 2026-11-12 18:00 | Reel 14 sn | Ofis mizahı: Pazartesi sabahı her şey “ACİL” → acil olan teslim tarihinden belli | 2026-w46/gorew_reel9.mp4 |
 | 2026-11-13 10:00 | Story 9 sn | Cuma kapanışı: şirket verileriniz güvende mi? KVKK, 256-bit, %99,9 | 2026-w46/gorew_story5.mp4 |
+| 2026-11-16 10:00 | Carousel (6) | Yıl sonu izinleri kimin onayında? İK onayları: yazılı izin, yönetici onayı, kadro talebi zincir onayda, işe alım hazırlık görevleri | 2026-w47/gorew_c9_* |
+| 2026-11-17 18:00 | Reel 17 sn | Devir teslimi: “Kim bakıyordu bu işe?” çalışan izinde → iş kişide değil kayıtta kalır, sorumlu değişir geçmiş kalır | 2026-w47/gorew_reel10.mp4 |
+| 2026-11-18 10:00 | Carousel (6) | Yıl bitmeden sorulacak 4 soru: açık işler, bekleyen onaylar, yeni yıla rutinler, gecikmeler nerede birikti | 2026-w47/gorew_c10_* |
+| 2026-11-19 18:00 | Reel 14 sn | Ofis mizahı: “Projeler ne durumda?” — “Excel'e bakayım.” dosya kilitli, takip_listesi_GÜNCEL(3).xlsx → durum herkes için aynı ekranda | 2026-w47/gorew_reel11.mp4 |
+| 2026-11-20 10:00 | Story 9 sn | Cuma: Yeni yıla düzenle girin (görev, onay, rutin) → demo/tanışma daveti | 2026-w47/gorew_story6.mp4 |
 
-Henüz işlenmemiş konular (öneri havuzu — hepsi patron/şirket sahibi gözünden anlatılır): masraf takibi · süre takibi · yedekleme ve veri sahipliği (KVKK/256-bit story'de kısaca işlendi; derin anlatım yapılmadı) · müşteri referansları (Baumit, Alb Menkul Değerler) · izin / işe alım onayları · ofis mizahı ("son hali_v3_final", toplantı ve Pazartesi "acil" işlendi; başka örnek: "Kim bakıyordu bu işe?" devir teslimi, yıl sonu telaşı) · fiyat/demonun duyurusu
+Henüz işlenmemiş konular (öneri havuzu — hepsi patron/şirket sahibi gözünden anlatılır): masraf takibi · süre takibi · yedekleme ve veri sahipliği (KVKK/256-bit story'de kısaca işlendi; derin anlatım yapılmadı) · müşteri referansları (Baumit, Alb Menkul Değerler) · fiyat duyurusu (demo daveti story'de işlendi) · ofis mizahı (son hali_v3_final, toplantı, Pazartesi “acil”, Excel takip listesi ve devir teslimi işlendi; başka örnek: “reply all” zincirleri, tatil öncesi son gün telaşı) · çeyrek/ay sonu kapanışı (yıl sonu 4 soru işlendi)
