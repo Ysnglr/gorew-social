@@ -290,7 +290,65 @@ const DECKS={
     <div class="card" style="width:290px;height:260px;padding:36px"><div class="h1" style="font-size:62px;white-space:nowrap">KVKK</div><div style="font-size:26px;color:var(--mut);margin-top:12px">uyumlu altyapı</div></div>
     <div class="card" style="width:290px;height:260px;padding:36px"><div class="h1" style="font-size:62px;white-space:nowrap">256-bit</div><div style="font-size:26px;color:var(--mut);margin-top:12px">şifreleme</div></div>
     <div class="card" style="width:290px;height:260px;padding:36px"><div class="h1 grad" style="font-size:62px;white-space:nowrap">%99,9</div><div style="font-size:26px;color:var(--mut);margin-top:12px">erişilebilirlik</div></div></div>`,
-  ()=>ctaT('Şirketinizin bilgisi<br><span class="grad">şirketinizde kalsın.</span>')]
+  ()=>ctaT('Şirketinizin bilgisi<br><span class="grad">şirketinizde kalsın.</span>')],
+ c14:[
+  ()=>`<div class="big h1" style="top:260px;font-size:100px">Fuar hazırlığı<br><span class="grad">kimin aklında?</span></div>
+   <div class="big tx" style="top:540px">Stand, katalog, ödeme, konaklama…<br>Her biri ayrı bir yazışmada.</div><div id="nts"></div>`,
+  ()=>`<div class="big k grad" style="top:230px">01</div><div class="big h1" style="top:420px;font-size:84px">İş, parçalarına<br>ayrılır.</div>
+   <div class="big tx" style="top:640px">Her parçanın <b>bir sahibi</b> ve <b>bir tarihi</b> var.<br>“Kim bakıyordu?” sorusu ortadan kalkar.</div>
+   <div class="a card" style="left:80px;top:830px;width:920px;height:390px;padding:34px 44px">
+    <div style="font-size:24px;color:var(--mut);font-weight:600;letter-spacing:.06em">PROJE · ŞUBAT FUARI</div>
+    ${[['av1','Burak Ö. · 28 Ocak','Stand kurulumu','Yapılıyor','#2bd47f'],['av3','Selim K. · 20 Ocak','Katalog baskısı','Açık','#4b67f6'],['av2','Caner A. · 15 Ocak','Konaklama ve ulaşım','Hazır','#00a3ff']].map((r,i)=>`
+    <div style="display:flex;align-items:center;gap:22px;margin-top:${i?20:30}px;padding-top:${i?20:0}px;border-top:${i?'1px solid var(--line)':'0'}">
+     <img src="../assets/${r[0]}.png" style="width:64px;height:64px;border-radius:50%;flex:none"><div style="min-width:0"><div style="font-size:23px;color:var(--mut)">${r[1]}</div><div style="font-size:30px;font-weight:600;margin-top:4px;white-space:nowrap">${r[2]}</div></div>
+     <div class="pill" style="margin-left:auto;flex:none;height:52px;font-size:23px;background:${r[4]}22;color:${r[4]}"><i style="width:12px;height:12px;border-radius:50%;background:${r[4]};display:block"></i>${r[3]}</div></div>`).join('')}
+   </div>`,
+  ()=>`<div class="big k grad" style="top:230px">02</div><div class="big h1" style="top:420px;font-size:84px">Ödemeler sırayla<br>onaylanır.</div>
+   <div class="big tx" style="top:640px">Stand ve baskı ödemesi e-postada beklemez.<br><b>Sıra kimdeyse talep onda.</b></div><div id="chainBox" class="a" style="left:117px;top:800px;transform:scale(.9);transform-origin:0 0"></div>`,
+  ()=>`<div class="big k grad" style="top:230px">03</div><div class="big h1" style="top:420px;font-size:84px">Belgeler işin<br>içinde.</div>
+   <div class="big tx" style="top:640px">Stand planı, sözleşme, baskı teklifi…<br><b>Son hali hangisi</b> diye aranmaz.</div>
+   <div class="a card" style="left:80px;top:830px;width:920px;height:390px;padding:34px 44px">
+    <div style="font-size:24px;color:var(--mut);font-weight:600;letter-spacing:.06em">GÖREV · STAND KURULUMU</div>
+    ${[['av1','Belge · Burak Ö.','stand_plani_onayli.pdf'],['av4','Belge · Genel müdür','katilim_sozlesmesi.pdf'],['av3','Not · Selim K.','Baskı teklifi onaya gönderildi.']].map((r,i)=>`
+    <div style="display:flex;align-items:center;gap:22px;margin-top:${i?20:30}px;padding-top:${i?20:0}px;border-top:${i?'1px solid var(--line)':'0'}">
+     <img src="../assets/${r[0]}.png" style="width:64px;height:64px;border-radius:50%;flex:none"><div style="min-width:0"><div style="font-size:23px;color:var(--mut)">${r[1]}</div><div style="font-size:30px;font-weight:600;margin-top:4px;white-space:nowrap">${r[2]}</div></div></div>`).join('')}
+   </div>`,
+  ()=>`<div class="big k grad" style="top:230px">04</div><div class="big h1" style="top:420px;font-size:84px">Siz tek ekrandan<br>izlersiniz.</div>
+   <div class="big tx" style="top:640px">Ne bitti, ne onay bekliyor, ne gecikti?<br>Toplantıya gerek kalmadan <b>ekranda</b>.</div>
+   ${tcList([['av2','Konaklama ve ulaşım','Caner A. · 15 Ocak','Hazır','#2bd47f'],['av3','Katalog baskı ödemesi','Selim K. · Finans onayında','Onay bekliyor','#f5a524'],['av1','Tanıtım filmi','Burak Ö. · 10 Ocak','Gecikti','#f0453a']],810,130,20)}`,
+  ()=>ctaT('Fuar telaşla değil,<br><span class="grad">planla gelsin.</span>')],
+ c15:[
+  ()=>`<div class="big h1" style="top:260px;font-size:100px">Hangi işiniz<br><span class="grad">gerçekten kârlı?</span></div>
+   <div class="big tx" style="top:540px">Ciro belli. Peki o işe giden<br>saat, masraf ve ek talepler?</div><div id="nts"></div>`,
+  ()=>`<div class="big k grad" style="top:230px">01</div><div class="big h1" style="top:420px;font-size:84px">Süre işin<br>içinde.</div>
+   <div class="big tx" style="top:640px">Görevlere işlenen süre projede toplanır.<br>Amaç kişiyi izlemek değil, <b>işin maliyetini</b> bilmek.</div>
+   <div class="a card" style="left:80px;top:830px;width:920px;height:390px;padding:34px 44px">
+    <div style="font-size:24px;color:var(--mut);font-weight:600;letter-spacing:.06em">PROJE · BAYİ KATALOĞU · SÜRE</div>
+    ${[['Tasarım','Pazarlama','22 saat'],['Fotoğraf çekimi','Pazarlama','14 saat'],['Müşteri revizyonları','Pazarlama','16 saat']].map((r,i)=>`
+    <div style="display:flex;align-items:center;gap:22px;margin-top:${i?20:30}px;padding-top:${i?20:0}px;border-top:${i?'1px solid var(--line)':'0'}">
+     <div style="flex:1;min-width:0"><div style="font-size:30px;font-weight:600;white-space:nowrap">${r[0]}</div><div style="font-size:23px;color:var(--mut);margin-top:4px">${r[1]}</div></div>
+     <div class="pill" style="height:52px;font-size:24px;background:rgba(75,103,246,.16);color:#9fb0ff">${ICON.clock}${r[2]}</div></div>`).join('')}
+   </div>`,
+  ()=>`<div class="big k grad" style="top:230px">02</div><div class="big h1" style="top:420px;font-size:84px">Masraf da işin<br>içinde.</div>
+   <div class="big tx" style="top:640px">Fiş, ilgili göreve eklenir ve onaydan geçer.<br>Ay sonunda <b>“bu hangi işe aitti?”</b> sorulmaz.</div>
+   <div class="a card" style="left:80px;top:830px;width:920px;height:390px;padding:34px 44px">
+    <div style="font-size:24px;color:var(--mut);font-weight:600;letter-spacing:.06em">PROJE · BAYİ KATALOĞU · MASRAF</div>
+    ${[['Stüdyo kirası','Fiş ekli'],['Baskı provası','Fiş ekli'],['Kurye gönderimi','Fiş ekli']].map((r,i)=>`
+    <div style="display:flex;align-items:center;gap:22px;margin-top:${i?20:30}px;padding-top:${i?20:0}px;border-top:${i?'1px solid var(--line)':'0'}">
+     <div style="flex:1;min-width:0"><div style="font-size:30px;font-weight:600;white-space:nowrap">${r[0]}</div><div style="font-size:23px;color:var(--mut);margin-top:4px">${r[1]}</div></div>
+     <div class="pill" style="height:52px;font-size:23px;background:rgba(43,212,127,.15);color:var(--green)">${ICON.thumb}Onaylandı</div></div>`).join('')}
+   </div>`,
+  ()=>`<div class="big k grad" style="top:230px">03</div><div class="big h1" style="top:420px;font-size:84px">Ek talep<br>görünür olur.</div>
+   <div class="big tx" style="top:640px">Kapsam dışı revizyon ayrı bir görevdir.<br>Müşteriyle <b>kayıtla</b> konuşursunuz.</div>
+   ${tcList([['av3','Revizyon 1','Kapak ve renkler','Kapsamda','#2bd47f'],['av3','Revizyon 2','Ürün sayfaları','Kapsamda','#2bd47f'],['av2','Revizyon 3','Yeni ürün grubu eklendi','Ek talep','#f0453a']],810,130,20)}`,
+  ()=>`<div class="big k grad" style="top:230px">04</div><div class="big h1" style="top:420px;font-size:84px">Sonraki teklif<br>kayda dayanır.</div>
+   <div class="big tx" style="top:640px">Proje kapanınca süre, masraf ve ek talepler<br>yan yana. <b>Hangi iş kazandırıyor, görürsünüz.</b></div>
+   <div class="a card" style="left:80px;top:850px;width:920px;height:300px;padding:44px">
+     <div style="display:flex;justify-content:space-between;align-items:center"><div><div style="font-size:24px;color:var(--mut)">Proje</div><div style="font-size:36px;font-weight:600;margin-top:6px">Bayi kataloğu</div></div>
+     <div class="pill" style="height:56px;font-size:24px;background:#949cab22;color:#cfd5df"><i style="width:13px;height:13px;border-radius:50%;background:#949cab;display:block"></i>Kapatıldı</div></div>
+     <div style="display:flex;gap:70px;margin-top:40px">${[['Harcanan süre','52 saat'],['Masraf kaydı','3 kalem'],['Ek talep','1 görev']].map(x=>`<div><div style="font-size:24px;color:var(--mut)">${x[0]}</div><div style="font-family:'Inter Display';font-size:48px;font-weight:700;margin-top:8px">${x[1]}</div></div>`).join('')}</div>
+   </div>`,
+  ()=>ctaT('Kârlılık tahminle değil,<br><span class="grad">kayıtla konuşulsun.</span>')]
 };
 function ctaT(h){return cta.replace(/<div class="big h1"[^]*?<\/div>/,`<div class="big h1" style="top:520px;text-align:center;font-size:84px">${h}</div>`).replace('top:860px','top:770px').replace('top:1060px','top:980px');}
 const n=DECKS[deck].length;
@@ -299,7 +357,9 @@ const s=el(`<div class="slide" style="display:block">${DECKS[deck][idx-1]()}
  ${idx<n?`<div class="swipe">${swipe}</div>`:''}<div class="foot">@gorew.app</div></div>`);
 $('slides').appendChild(s);
 T($('glowA'),{x:-600+idx*90,y:-700});T($('glowB'),{x:200-idx*60,y:500});
-const NTS={c13:[{x:80,y:760,r:-3,c:'#2a9d5c',i:'chat',h:'Yönetim Grubu',m:'şimdi',b:'Eski teklifler kimdeydi?'},{x:380,y:910,r:2.5,c:'#3d6fd6',i:'mail',h:'Muhasebe',m:'dün',b:'Sözleşmenin son hali hangisi?',k:'5'},{x:110,y:1060,r:-1.5,c:'#d0453b',i:'file',h:'Bilgi İşlem',m:'2 gün önce',b:'Bilgisayar servise gitti'}],c11:[{x:80,y:760,r:-3,c:'#3d6fd6',i:'mail',h:'Muhasebe',m:'dün',b:'Bu fişler hangi işe ait?',k:'9'},{x:380,y:910,r:2.5,c:'#2a9d5c',i:'chat',h:'Saha Grubu',m:'2 dk',b:'Yakıt fişini attım, gördünüz mü?'},{x:110,y:1060,r:-1.5,c:'#d0453b',i:'cal',h:'Takvim',m:'yarın',b:'Ay sonu masraf kapanışı'}],
+const NTS={c14:[{x:80,y:760,r:-3,c:'#2a9d5c',i:'chat',h:'Fuar Grubu',m:'şimdi',b:'Stand ödemesi yapıldı mı?'},{x:380,y:910,r:2.5,c:'#3d6fd6',i:'mail',h:'Matbaa',m:'dün',b:'Katalog onayı ne zaman gelir?',k:'4'},{x:110,y:1060,r:-1.5,c:'#d0453b',i:'cal',h:'Takvim',m:'6 hafta',b:'Fuar açılışı · Şubat'}],
+ c15:[{x:80,y:760,r:-3,c:'#3d6fd6',i:'mail',h:'Muhasebe',m:'dün',b:'Bu proje kâr etti mi?',k:'2'},{x:380,y:910,r:2.5,c:'#2a9d5c',i:'chat',h:'Yönetim Grubu',m:'şimdi',b:'Teklifi neye göre vermiştik?'},{x:110,y:1060,r:-1.5,c:'#d0453b',i:'mail',h:'Müşteri',m:'2 saat önce',b:'Bir revizyon daha rica ediyoruz'}],
+ c13:[{x:80,y:760,r:-3,c:'#2a9d5c',i:'chat',h:'Yönetim Grubu',m:'şimdi',b:'Eski teklifler kimdeydi?'},{x:380,y:910,r:2.5,c:'#3d6fd6',i:'mail',h:'Muhasebe',m:'dün',b:'Sözleşmenin son hali hangisi?',k:'5'},{x:110,y:1060,r:-1.5,c:'#d0453b',i:'file',h:'Bilgi İşlem',m:'2 gün önce',b:'Bilgisayar servise gitti'}],c11:[{x:80,y:760,r:-3,c:'#3d6fd6',i:'mail',h:'Muhasebe',m:'dün',b:'Bu fişler hangi işe ait?',k:'9'},{x:380,y:910,r:2.5,c:'#2a9d5c',i:'chat',h:'Saha Grubu',m:'2 dk',b:'Yakıt fişini attım, gördünüz mü?'},{x:110,y:1060,r:-1.5,c:'#d0453b',i:'cal',h:'Takvim',m:'yarın',b:'Ay sonu masraf kapanışı'}],
  c12:[{x:80,y:760,r:-3,c:'#3d6fd6',i:'mail',h:'Müşteri',m:'dün',b:'Revizyon neden 3 hafta sürdü?'},{x:380,y:910,r:2.5,c:'#2a9d5c',i:'chat',h:'Yönetim Grubu',m:'şimdi',b:'Teklifi kaç saate göre verelim?'},{x:110,y:1060,r:-1.5,c:'#d0453b',i:'cal',h:'Takvim',m:'gecikti',b:'Proje teslimi gecikti'}],
  c9:[{x:80,y:760,r:-3,c:'#2a9d5c',i:'chat',h:'Satış Grubu',m:'dün',b:'Aralık’ta kim izinde?'},{x:380,y:910,r:2.5,c:'#3d6fd6',i:'mail',h:'İnsan Kaynakları',m:'2 gün önce',b:'Bu izni kim onayladı?',k:'4'},{x:110,y:1060,r:-1.5,c:'#d0453b',i:'cal',h:'Takvim',m:'şimdi',b:'Aynı hafta 3 kişi izinde'}],
  c10:[{x:80,y:815,r:-3,c:'#d0453b',i:'cal',h:'Takvim',m:'31 Aralık',b:'Yıl sonu kapanışı'},{x:380,y:960,r:2.5,c:'#2a9d5c',i:'chat',h:'Yönetim Grubu',m:'şimdi',b:'Bu iş bu yıl bitecekti?'},{x:110,y:1105,r:-1.5,c:'#3d6fd6',i:'mail',h:'Muhasebe',m:'dün',b:'Yıl sonu evrakları ne durumda?',k:'5'}],
@@ -311,8 +371,8 @@ const NTS={c13:[{x:80,y:760,r:-3,c:'#2a9d5c',i:'chat',h:'Yönetim Grubu',m:'şim
  c4:[{x:80,y:790,r:-3,c:'#d0453b',i:'cal',h:'Takvim',m:'gecikti',b:'Ruhsat yenileme gecikti'},{x:380,y:935,r:2.5,c:'#d0453b',i:'file',h:'Sözleşme',m:'dün',b:'Kira sözleşmesi bitti'},{x:110,y:1080,r:-1.5,c:'#d0453b',i:'bell',h:'Hatırlatma',m:'3 gün önce',b:'Poliçe yenilenmedi'}]};
 if($('nts')&&NTS[deck]){NTS[deck].forEach(x=>{const e=notif(x);e.style.transform=`rotate(${x.r}deg)`;$('nts').appendChild(e);});}
 else if($('nts')){[{x:80,y:780,r:-3,c:'#2a9d5c',i:'chat',h:'Ekip Grubu',m:'şimdi',b:'Bu iş kimdeydi?',k:'48'},{x:380,y:930,r:2.5,c:'#3d6fd6',i:'mail',h:'E-posta',m:'2 dk',b:'Re: Re: Fw: Teklif onayı?'},{x:110,y:1080,r:-1.5,c:'#d0453b',i:'cal',h:'Takvim',m:'gecikti',b:'Ruhsat yenileme gecikti'}].forEach(x=>{const e=notif(x);e.style.transform=`rotate(${x.r}deg)`;$('nts').appendChild(e);});}
-if($('chainBox')){const c=(deck==='c9'&&idx===3?chainCard('Yıllık izin · 22–26 Aralık','Satış · 16 Kasım',[{img:'av1',role:'Burak Ö.'},{img:'av2',role:'Birim yön.'},{img:'av3',role:'İK'},{img:'av4',role:'Genel müdür'}]):deck==='c9'?chainCard('Kadro talebi · Satış temsilcisi','Satış · 16 Kasım',[{img:'av2',role:'Birim yön.'},{img:'av3',role:'İK'},{img:'av1',role:'Finans'},{img:'av4',role:'Genel müdür'}]):deck==='c13'?chainCard('Bayi sözleşmesi yenileme','Satış · 2 Aralık',[{img:'av2',role:'Caner A.'},{img:'av1',role:'Hukuk'},{img:'av3',role:'Finans'},{img:'av4',role:'Genel müdür'}]):deck==='c11'?chainCard('Masraf · Bayi ziyareti konaklama','Satış · 23 Kasım',[{img:'av1',role:'Burak Ö.'},{img:'av2',role:'Birim yön.'},{img:'av3',role:'Finans'},{img:'av4',role:'Genel müdür'}]):deck==='c5'?chainCard('Kampanya görselleri · Kasım','Pazarlama · 4 Kasım',[{img:'av1',role:'Ajans'},{img:'av2',role:'Pazarlama'},{img:'av3',role:'Birim yön.'},{img:'av4',role:'Genel müdür'}]):deck==='c7'?chainCard('Satın alma · Depo raf sistemi','Lojistik · 9 Kasım',STEPS):deck==='c3'?chainCard('Fuar stand ödemesi','Pazarlama · 28 Ekim',STEPS):chainCard('Satın alma · MacBook Pro','Planlama · 14 Nisan',STEPS));$('chainBox').appendChild(c.root);
-  const full=(deck==='c13')||(deck==='c9'&&idx===4)||(deck==='c2'&&idx===5)||(deck==='c7'&&idx===4);const part=(deck==='c11')||(deck==='c9'&&idx===3)||(deck==='c2'&&idx===3)||(deck==='c3'&&idx===3)||(deck==='c5')||(deck==='c7'&&idx===3);
+if($('chainBox')){const c=(deck==='c9'&&idx===3?chainCard('Yıllık izin · 22–26 Aralık','Satış · 16 Kasım',[{img:'av1',role:'Burak Ö.'},{img:'av2',role:'Birim yön.'},{img:'av3',role:'İK'},{img:'av4',role:'Genel müdür'}]):deck==='c9'?chainCard('Kadro talebi · Satış temsilcisi','Satış · 16 Kasım',[{img:'av2',role:'Birim yön.'},{img:'av3',role:'İK'},{img:'av1',role:'Finans'},{img:'av4',role:'Genel müdür'}]):deck==='c14'?chainCard('Fuar · Katalog baskı ödemesi','Pazarlama · 7 Aralık',[{img:'av3',role:'Selim K.'},{img:'av2',role:'Birim yön.'},{img:'av1',role:'Finans'},{img:'av4',role:'Genel müdür'}]):deck==='c13'?chainCard('Bayi sözleşmesi yenileme','Satış · 2 Aralık',[{img:'av2',role:'Caner A.'},{img:'av1',role:'Hukuk'},{img:'av3',role:'Finans'},{img:'av4',role:'Genel müdür'}]):deck==='c11'?chainCard('Masraf · Bayi ziyareti konaklama','Satış · 23 Kasım',[{img:'av1',role:'Burak Ö.'},{img:'av2',role:'Birim yön.'},{img:'av3',role:'Finans'},{img:'av4',role:'Genel müdür'}]):deck==='c5'?chainCard('Kampanya görselleri · Kasım','Pazarlama · 4 Kasım',[{img:'av1',role:'Ajans'},{img:'av2',role:'Pazarlama'},{img:'av3',role:'Birim yön.'},{img:'av4',role:'Genel müdür'}]):deck==='c7'?chainCard('Satın alma · Depo raf sistemi','Lojistik · 9 Kasım',STEPS):deck==='c3'?chainCard('Fuar stand ödemesi','Pazarlama · 28 Ekim',STEPS):chainCard('Satın alma · MacBook Pro','Planlama · 14 Nisan',STEPS));$('chainBox').appendChild(c.root);
+  const full=(deck==='c13')||(deck==='c9'&&idx===4)||(deck==='c2'&&idx===5)||(deck==='c7'&&idx===4);const part=(deck==='c14')||(deck==='c11')||(deck==='c9'&&idx===3)||(deck==='c2'&&idx===3)||(deck==='c3'&&idx===3)||(deck==='c5')||(deck==='c7'&&idx===3);
   c.update(full?99:(part?11.2:99),[10.5,11.0,11.5],full?11.8:(part?99:11.8),full?12.1:99);c.root.style.opacity=1;c.root.style.transform='none';}
 const ROWS={'c3_4':[{t:'Haftalık satış raporu',f:'Her cuma · 16:00'},{t:'Araç bakımı',f:'Her 3 ayda bir'},{t:'Kira ödemesi',f:'Her ayın 1\'i'}],
  'c4_2':[{t:'İşyeri ruhsatı yenileme',f:'Yıllık · 14 Ekim',late:1},{t:'Çevre izni belgesi',f:'Yıllık · 2 Aralık'}],

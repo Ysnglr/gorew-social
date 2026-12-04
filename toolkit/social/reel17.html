@@ -1,0 +1,47 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Reel 17</title>
+<link rel="stylesheet" href="common.css"><style>html,body,#stage{width:1080px;height:1920px}
+.bb{position:absolute;display:flex;align-items:center;gap:22px;padding:26px 34px;border-radius:34px;background:rgba(30,33,41,.94);border:1px solid #333845;box-shadow:0 24px 50px rgba(0,0,0,.55)}
+.bb img{width:76px;height:76px;border-radius:50%;flex:none}
+.bb .n{font-size:24px;color:var(--mut)}.bb .m{font-size:34px;font-weight:600;margin-top:4px;white-space:nowrap}
+</style></head><body>
+<div id="stage">
+  <div id="glowA" class="glow" style="background:radial-gradient(circle,rgba(75,103,246,.28) 0%,rgba(75,103,246,0) 60%)"></div>
+  <div id="glowB" class="glow" style="background:radial-gradient(circle,rgba(0,214,170,.17) 0%,rgba(0,214,170,0) 60%)"></div>
+  <div class="scene" id="s0">
+    <div class="a pill" id="pl" style="left:70px;top:300px;background:rgba(75,103,246,.16);color:#9fb0ff;font-size:30px;height:68px">Haftalık toplantı · 10:00</div>
+    <div class="a h1" id="h0" style="left:70px;top:410px;width:940px;font-size:96px"><span class="ln"><span>“Müşteriye teklifi</span></span><span class="ln"><span>kim gönderdi?”</span></span></div>
+    <div class="bb a" id="b0" style="left:70px;top:720px"><img src="../assets/av2.png"><div><div class="n">Caner A.</div><div class="m">Selim gönderdi sanıyordum.</div></div></div>
+    <div class="bb a" id="b1" style="left:190px;top:890px"><img src="../assets/av3.png"><div><div class="n">Selim K.</div><div class="m">Ben de Burak'ı.</div></div></div>
+    <div class="bb a" id="b2" style="left:110px;top:1060px"><img src="../assets/av1.png"><div><div class="n">Burak Ö.</div><div class="m">Ben sizi sanmıştım. 😅</div></div></div>
+    <div class="a h1" id="q" style="left:70px;top:1300px;width:940px;font-size:64px">Teklif: <span style="color:var(--red)">gönderilmedi.</span> 🙃</div>
+  </div>
+  <div class="scene" id="s1">
+    <div class="a h1" id="h1" style="left:70px;top:300px;width:940px;font-size:100px"><span class="ln"><span>Gorew'de her işin</span></span><span class="ln"><span class="grad">tek sahibi var.</span></span></div>
+    <div id="card" class="a card" style="left:70px;top:660px;width:940px;height:300px;padding:44px">
+      <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-size:38px;font-weight:600">Müşteri teklifini gönder</div><div class="pill" id="stp" style="background:rgba(43,212,127,.14);color:var(--green)"><i style="width:14px;height:14px;border-radius:50%;background:var(--green);display:block"></i>Yapılıyor</div></div>
+      <div style="display:flex;align-items:center;gap:22px;margin-top:44px"><img src="../assets/av3.png" style="width:96px;height:96px;border-radius:50%"><div><div style="font-size:34px;font-weight:600">Selim K.</div><div style="font-size:26px;color:var(--mut);margin-top:4px">Sorumlu · Teslim bugün 17:00</div></div></div>
+    </div>
+    <div class="a sub" id="s1s" style="left:70px;top:1040px;width:940px;font-size:40px;color:#cfd5df">Kimde olduğu ekranda, tarihi belli.<br><b style="color:#fff;font-weight:600">Toplantıda tahmin yürütülmez.</b></div>
+  </div>
+  <div class="scene" id="s2">
+    <img class="a" id="eIcon" src="../assets/logo_icon.png" style="left:440px;top:440px;width:200px;height:198px">
+    <img class="a" id="eWord" src="../assets/logo_word.png" style="left:315px;top:690px;width:450px;height:114px">
+    <div class="a h1" id="t1" style="left:0;top:930px;width:1080px;text-align:center;font-size:72px;font-weight:600;line-height:1.2">“Sanmıştım” değil,</div>
+    <div class="a h1 grad" id="t2" style="left:0;top:1020px;width:1080px;text-align:center;font-size:72px;font-weight:600;line-height:1.2">sahibi belli.</div>
+    <div class="a" id="url" style="left:300px;top:1260px;width:480px;height:84px;border-radius:42px;border:2px solid #2f3540;display:grid;place-items:center;font-size:34px;font-weight:600;color:#e6e9ef">www.gorew.com.tr</div>
+  </div>
+</div>
+<script src="common.js"></script>
+<script>
+const BR=[-2,1.5,-1];
+function render(t){glows(t);
+  if(scene($('s0'),t,0,6.0,.01,.3)){fadeUp($('pl'),t,.05,.4,14);reveal($('h0'),t,.3,.25);
+    ['b0','b1','b2'].forEach((id,i)=>{const t0=1.3+i*.75;const p=P(t,t0,t0+.35);T($(id),{y:(1-eb(p))*40,r:BR[i],s:L(.9,1,eb(p)),op:C(p*3)});});
+    const qp=P(t,3.9,4.3);T($('q'),{y:(1-eo(qp))*20,s:L(.95,1,eb(qp)),op:qp});}
+  if(scene($('s1'),t,5.9,10.1)){reveal($('h1'),t,6.0);const cp=P(t,6.5,6.9);T($('card'),{y:(1-eb(cp))*40,s:L(.94,1,eb(cp)),op:C(cp*3)});fadeUp($('s1s'),t,7.4,.5,20);}
+  if(scene($('s2'),t,10.0,14,.3,.01)){const b=10.1;const ip=P(t,b,b+.5);T($('eIcon'),{s:pop(t,b,.5),r:(1-eo(ip))*-90,op:C(ip*3)});
+    const wp=eo(P(t,b+.3,b+.8));$('eWord').style.clipPath=`inset(0 ${(1-wp)*100}% 0 0)`;T($('eWord'),{op:wp});
+    fadeUp($('t1'),t,b+.7,.5,30);fadeUp($('t2'),t,b+1.0,.5,30);fadeUp($('url'),t,b+1.5,.5,16);}
+}
+window.render=render;window.ready=ready();autoplay(14);
+</script></body></html>

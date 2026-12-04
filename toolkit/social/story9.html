@@ -1,0 +1,35 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Story 9</title>
+<link rel="stylesheet" href="common.css"><style>html,body,#stage{width:1080px;height:1920px}
+.sr{position:absolute;left:0;width:940px;height:150px;display:flex;align-items:center;gap:30px;padding:0 40px}
+.sr .ic{width:84px;height:84px;border-radius:24px;flex:none;display:grid;place-items:center;background:linear-gradient(135deg,var(--g1),var(--g2))}
+.sr .v{width:300px;font-family:'Inter Display',Inter;font-size:44px;font-weight:700;letter-spacing:-.03em;flex:none;white-space:nowrap}
+.sr .d{font-size:30px;color:#cfd5df;white-space:nowrap}
+</style></head><body>
+<div id="stage">
+  <div id="glowA" class="glow" style="background:radial-gradient(circle,rgba(75,103,246,.3) 0%,rgba(75,103,246,0) 60%)"></div>
+  <div id="glowB" class="glow" style="background:radial-gradient(circle,rgba(0,214,170,.2) 0%,rgba(0,214,170,0) 60%)"></div>
+  <div class="scene" id="s0">
+    <div class="a pill" id="fri" style="left:90px;top:330px;background:rgba(75,103,246,.16);color:#9fb0ff;font-size:30px;height:68px">Cuma · Haftayı kapatırken</div>
+    <div class="a h1" id="h0" style="left:90px;top:440px;width:920px;font-size:96px"><span class="ln"><span>İşleriniz e-postada</span></span><span class="ln"><span>mı kapanıyor,</span></span><span class="ln"><span class="grad">kayıtta mı?</span></span></div>
+    <div class="a" id="lbl" style="left:90px;top:860px;font-size:30px;color:var(--mut);font-weight:600">Gorew'de bugüne kadar</div><div id="list" class="a" style="left:70px;top:920px;width:940px;height:500px"></div>
+  </div>
+  <div class="scene" id="s1">
+    <div class="a h1" id="h1" style="left:0;top:470px;width:1080px;text-align:center;font-size:100px"><span class="ln"><span>Sıradaki kayıt</span></span><span class="ln"><span class="grad">sizin ekibinizden.</span></span></div>
+    <img class="a" id="eIcon" src="../assets/logo_icon.png" style="left:450px;top:780px;width:180px;height:179px">
+    <div class="a sub" id="s1s" style="left:0;top:1020px;width:1080px;text-align:center;font-size:36px;color:#cfd5df">Görev · Onay · Rutin · Belge<br>tek platformda</div>
+    <div class="a" id="url" style="left:300px;top:1200px;width:480px;height:84px;border-radius:42px;background:linear-gradient(90deg,var(--g1),var(--g2));display:grid;place-items:center;font-size:34px;font-weight:700;color:#04110c">www.gorew.com.tr</div>
+  </div>
+</div>
+<script src="common.js"></script>
+<script>
+const K=s=>s.replace(/width="\d+" height="\d+" /,'').replace('<svg ','<svg width="40" height="40" ').replace(/stroke="(#[0-9a-f]+|currentColor)"/,'stroke="#04110c"');
+const USERS='<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#04110c" stroke-width="2.4" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></svg>';
+const SR=[{ic:K(ICON.chk(40)),v:'90.000+',d:'görev yönetildi'},{ic:K(ICON.thumb).replace('fill="currentColor"','fill="#04110c"'),v:'23.000+',d:'onay talebi'},{ic:USERS,v:'450',d:'kullanıcı'}];
+const rows=SR.map((a,i)=>{const d=el(`<div class="sr card a" style="top:${i*170}px"><div class="ic">${a.ic}</div><div class="v">${a.v}</div><div class="d">${a.d}</div></div>`);$('list').appendChild(d);return d;});
+function render(t){glows(t);
+  if(scene($('s0'),t,0,5.0,.01,.35)){fadeUp($('fri'),t,.1,.5,20);fadeUp($('lbl'),t,1.2,.4,14);reveal($('h0'),t,.25);
+    rows.forEach((d,i)=>{const t0=1.4+i*.45;const p=P(t,t0,t0+.4);T(d,{y:(1-eb(p))*40,s:L(.92,1,eb(p)),op:C(p*3)});});}
+  if(scene($('s1'),t,4.9,9,.3,.01)){reveal($('h1'),t,5.0);const ip=P(t,5.6,6.1);T($('eIcon'),{s:pop(t,5.6,.5),r:(1-eo(ip))*-90,op:C(ip*3)});fadeUp($('s1s'),t,6.0,.5,20);fadeUp($('url'),t,6.4,.5,16);}
+}
+window.render=render;window.ready=ready();autoplay(9);
+</script></body></html>
