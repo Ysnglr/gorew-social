@@ -1,0 +1,37 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Story 10</title>
+<link rel="stylesheet" href="common.css"><style>html,body,#stage{width:1080px;height:1920px}
+.nr{display:flex;align-items:center;gap:22px;margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+.nr .ic{width:64px;height:64px;border-radius:18px;flex:none;display:grid;place-items:center;background:rgba(75,103,246,.16)}
+.nr .a1{font-size:23px;color:var(--mut)}.nr .a2{font-size:30px;font-weight:600;margin-top:4px;white-space:nowrap}
+</style></head><body>
+<div id="stage">
+  <div id="glowA" class="glow" style="background:radial-gradient(circle,rgba(75,103,246,.3) 0%,rgba(75,103,246,0) 60%)"></div>
+  <div id="glowB" class="glow" style="background:radial-gradient(circle,rgba(0,214,170,.2) 0%,rgba(0,214,170,0) 60%)"></div>
+  <div class="scene" id="s0">
+    <div class="a pill" id="fri" style="left:90px;top:330px;background:rgba(75,103,246,.16);color:#9fb0ff;font-size:30px;height:68px">Cuma · Haftanın son toplantısı</div>
+    <div class="a h1" id="h0" style="left:90px;top:440px;width:920px;font-size:100px"><span class="ln"><span>“Bu toplantı</span></span><span class="ln"><span>e-posta</span></span><span class="ln"><span>olabilirdi.”</span></span></div>
+    <div class="a h1" id="q" style="left:90px;top:860px;width:920px;font-size:64px;color:#cfd5df">Ya da tek bir<br><span class="grad">görev.</span> 🙃</div>
+    <div id="card" class="a card" style="left:70px;top:1080px;width:940px;padding:36px 44px">
+      <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-size:34px;font-weight:600">Bayi kampanyası hazırlığı</div><div class="pill" style="height:52px;font-size:23px;background:rgba(43,212,127,.14);color:var(--green)"><i style="width:12px;height:12px;border-radius:50%;background:var(--green);display:block"></i>Yapılıyor</div></div>
+      <div class="nr"><img src="../assets/av3.png" style="width:64px;height:64px;border-radius:50%"><div><div class="a1">Sorumlu</div><div class="a2">Selim K. · Teslim 22 Aralık</div></div></div>
+      <div class="nr"><div class="ic"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#9fb0ff" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></div><div><div class="a1">Belge · Not</div><div class="a2">kampanya_plani.pdf</div></div></div>
+    </div>
+  </div>
+  <div class="scene" id="s1">
+    <div class="a h1" id="h1" style="left:0;top:470px;width:1080px;text-align:center;font-size:96px"><span class="ln"><span>Durum ekranda,</span></span><span class="ln"><span class="grad">toplantı karara kalsın.</span></span></div>
+    <img class="a" id="eIcon" src="../assets/logo_icon.png" style="left:450px;top:780px;width:180px;height:179px">
+    <div class="a sub" id="s1s" style="left:0;top:1020px;width:1080px;text-align:center;font-size:36px;color:#cfd5df">Görev · Onay · Rutin · Belge<br>tek platformda</div>
+    <div class="a" id="url" style="left:300px;top:1200px;width:480px;height:84px;border-radius:42px;background:linear-gradient(90deg,var(--g1),var(--g2));display:grid;place-items:center;font-size:34px;font-weight:700;color:#04110c">www.gorew.com.tr</div>
+  </div>
+</div>
+<script src="common.js"></script>
+<script>
+const rows=[...document.querySelectorAll('#card .nr')];
+function render(t){glows(t);
+  if(scene($('s0'),t,0,5.0,.01,.35)){fadeUp($('fri'),t,.1,.5,20);reveal($('h0'),t,.25,.18);
+    const qp=P(t,1.5,1.9);T($('q'),{y:(1-eo(qp))*20,s:L(.95,1,eb(qp)),op:qp});
+    const cp=P(t,2.2,2.6);T($('card'),{y:(1-eb(cp))*40,s:L(.94,1,eb(cp)),op:C(cp*3)});rows.forEach((r,i)=>fadeUp(r,t,2.6+i*.3,.4,16));}
+  if(scene($('s1'),t,4.9,9,.3,.01)){reveal($('h1'),t,5.0);const ip=P(t,5.6,6.1);T($('eIcon'),{s:pop(t,5.6,.5),r:(1-eo(ip))*-90,op:C(ip*3)});fadeUp($('s1s'),t,6.0,.5,20);fadeUp($('url'),t,6.4,.5,16);}
+}
+window.render=render;window.ready=ready();autoplay(9);
+</script></body></html>
